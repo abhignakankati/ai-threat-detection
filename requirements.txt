@@ -1,0 +1,46 @@
+# Core Dependencies
+#numpy==1.24.3
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+
+# NLP & Text Processing
+nltk==3.8.1
+transformers==4.30.2
+torch==2.0.1
+sentence-transformers==2.2.2
+
+# Web Framework & API
+streamlit==1.25.0
+fastapi==0.100.0
+uvicorn==0.23.1
+pydantic==2.0.3
+
+# URL & Domain Analysis
+requests==2.31.0
+beautifulsoup4==4.12.2
+whois==0.9.27
+tldextract==3.4.4
+
+# Visualization
+plotly==5.15.0
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# Anomaly Detection
+pyod==1.1.0
+
+# Data Processing
+python-dotenv==1.0.0
+pyyaml==6.0.1
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+
+# Kaggle
+kaggle==1.5.16
+
+# Additional Security Tools
+validators==0.20.0
+dnspython==2.4.0
